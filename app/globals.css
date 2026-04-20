@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Fraunces', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --bg: #0a0f0d;
+  --surface: #111a16;
+  --surface-2: #1a2820;
+  --border: #1e3028;
+  --text: #e8f5f0;
+  --text-muted: #6b8f7e;
+  --brand: #14b8a6;
+  --brand-light: #5eead4;
+  --accent: #f0abfc;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.font-display { font-family: var(--font-display); }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+/* Card */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+/* Glow effect */
+.glow { box-shadow: 0 0 24px rgba(20, 184, 166, 0.15); }
+
+/* Agent badge colors */
+.agent-negotiation { background: rgba(110,231,183,0.15); border-color: #6ee7b7; color: #6ee7b7; }
+.agent-financial { background: rgba(103,232,249,0.15); border-color: #67e8f9; color: #67e8f9; }
+.agent-document { background: rgba(56,189,248,0.15); border-color: #38bdf8; color: #38bdf8; }
+.agent-bias_risk { background: rgba(196,181,253,0.15); border-color: #c4b5fd; color: #c4b5fd; }
+.agent-context_memory { background: rgba(240,171,252,0.15); border-color: #f0abfc; color: #f0abfc; }
